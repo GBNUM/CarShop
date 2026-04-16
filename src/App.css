@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  /* backgrounds */
+  --color-bg:              #0A0A0A;
+  --color-bg2:         #141414;
+  --color-border:          #1E1E1E;
+  --color-overlay:         rgba(255, 255, 255, 0.04);
+
+  /* text */
+  --color-text-primary:    #F5F0EB;
+  --color-text-muted:      #8A8680;
+
+  /* accent — champagne gold (swap for your chosen personality) */
+  --color-accent:          #C9A96E;
+  --color-accent-light:    #E8C87A;
+
+  /* alternates — uncomment to switch personality */
+  /* brushed silver  */
+  /* --color-accent:       #B8B8B8; */
+  /* --color-accent-light: #E8E8E8; */
+
+  /* ferrari red */
+  /* --color-accent:       #8B1A1A; */
+  /* --color-accent-light: #C0392B; */
+
+  /* midnight navy */
+  /* --color-accent:       #1A2A3A; */
+  /* --color-accent-light: #2E4A6A; */
+}
+
+
